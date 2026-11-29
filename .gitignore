@@ -1,0 +1,8 @@
+target/
+nbproject/private/
+.env
+.env.*
+*.key
+*.pem
+*.class
+*.log
